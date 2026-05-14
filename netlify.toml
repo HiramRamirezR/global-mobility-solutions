@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+[[plugins]]
+  package = "@netlify/plugin-emails"
+
+[forms]
+  # Netlify Forms configuration
+  submission_success_url = "/success.html"

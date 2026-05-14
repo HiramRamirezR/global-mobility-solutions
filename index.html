@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Mobility Puebla | Servicios Migratorios y Asesoría Consular</title>
+    <meta name="description" content="Despacho especializado en servicios migratorios, visas americanas y asesoría consular. Más de 10 años de experiencia brindando soluciones claras, seguras y confiables.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="glass" style="position: fixed; width: 100%; z-index: 1000; padding: 1rem 0;">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo" style="font-family: 'Outfit', sans-serif; font-size: 1.2rem; color: var(--secondary-blue); font-weight: 800;">
+                GLOBAL <span style="color: var(--accent-red);">MOBILITY</span> PUEBLA
+            </div>
+            
+            <div style="display: flex; gap: 1.5rem; align-items: center;">
+                <nav class="main-nav" style="display: flex; gap: 2rem; align-items: center;">
+                    <a href="#servicios" data-i18n="nav-servicios" style="text-decoration: none; color: var(--secondary-blue); font-weight: 600;">Servicios</a>
+                    <a href="#visa-usa" data-i18n="nav-visa" style="text-decoration: none; color: var(--secondary-blue); font-weight: 600;">Visa USA</a>
+                </nav>
+
+                <!-- Language Selector -->
+                <div class="lang-selector" style="position: relative; display: inline-block;">
+                    <select id="langSelect" style="background: white; border: 1px solid var(--primary-blue); border-radius: 20px; padding: 0.4rem 1.8rem 0.4rem 0.6rem; color: var(--secondary-blue); font-weight: 700; cursor: pointer; font-size: 0.75rem; appearance: none; -webkit-appearance: none; outline: none; box-shadow: var(--shadow-premium);">
+                        <option value="es">🇲🇽 ES</option>
+                        <option value="en">🇺🇸 EN</option>
+                        <option value="de">🇩🇪 DE</option>
+                        <option value="pt">🇵🇹 PT</option>
+                    </select>
+                    <i class="fas fa-chevron-down" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-size: 0.6rem; pointer-events: none; color: var(--primary-blue);"></i>
+                </div>
+
+                <a href="#contacto" data-i18n="nav-contacto" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 style="font-size: 4rem; margin-bottom: 1.5rem;" data-i18n="hero-title">
+                        Soluciones <br>
+                        <span class="gradient-text">Migratorias Claras</span>
+                    </h1>
+                    <p style="font-size: 1.25rem; margin-bottom: 2.5rem; color: #4b5563; max-width: 600px;" data-i18n="hero-desc">
+                        Despacho especializado en servicios migratorios, asesoría consular y atención personalizada. Contamos con <strong>más de 10 años de experiencia</strong> brindando soluciones seguras y confiables para nacionales y extranjeros.
+                    </p>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#contacto" class="btn btn-primary" data-i18n="hero-cta-contact">Iniciar Trámite</a>
+                        <a href="#servicios" class="btn" style="border: 2px solid var(--primary-blue); color: var(--primary-blue);" data-i18n="hero-cta-services">Ver Servicios</a>
+                    </div>
+                </div>
+                <div class="hero-image" style="height: 450px; background: #fff; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow-premium);">
+                    <img src="assets/images/hero.png" alt="Global Mobility Puebla" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciadores & Idiomas -->
+    <section id="experiencia" style="background: white;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem;" data-i18n="diff-title">¿Por qué elegirnos?</h2>
+                    <ul style="list-style: none; display: grid; gap: 1rem;">
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-certificate" style="color: var(--accent-red);"></i> <span data-i18n="diff-1">Más de 10 años de experiencia</span></li>
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-user-tie" style="color: var(--accent-red);"></i> <span data-i18n="diff-2">Atención personalizada y acompañamiento</span></li>
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-eye" style="color: var(--accent-red);"></i> <span data-i18n="diff-3">Seguimiento constante</span></li>
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-laptop-house" style="color: var(--accent-red);"></i> <span data-i18n="diff-4">Atención virtual y presencial</span></li>
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-shield-halved" style="color: var(--accent-red);"></i> <span data-i18n="diff-5">Procesos claros y transparentes</span></li>
+                        <li style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-globe" style="color: var(--accent-red);"></i> <span data-i18n="diff-6">Asesoría Internacional y Acompañamiento Global</span></li>
+                    </ul>
+                </div>
+                <div class="glass" style="padding: 3rem; border-radius: 30px; border: 2px solid var(--bg-soft);">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary-blue);" data-i18n="lang-title">Idiomas de Atención</h3>
+                    <p style="margin-bottom: 2rem; color: #4b5563;" data-i18n="lang-desc">Brindamos asesoría personalizada en el idioma de tu preferencia para asegurar una comunicación clara:</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600;"><span style="font-size: 1.5rem;">🇲🇽</span> <span data-i18n="lang-es">Español</span></div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600;"><span style="font-size: 1.5rem;">🇺🇸</span> <span data-i18n="lang-en">Inglés</span></div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600;"><span style="font-size: 1.5rem;">🇩🇪</span> <span data-i18n="lang-de">Alemán</span></div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600;"><span style="font-size: 1.5rem;">🇵🇹</span> <span data-i18n="lang-pt">Portugués</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" style="background-color: var(--bg-soft);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;" data-i18n="services-title">Nuestros Servicios Especializados</h2>
+                <div style="width: 80px; height: 4px; background: var(--accent-red); margin: 0 auto;"></div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Mexico -->
+                <div class="glass" style="padding: 2.5rem; border-radius: 24px;">
+                    <i class="fas fa-landmark-flag" style="font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="ser-mex-title">Migración en México</h3>
+                    <ul style="margin-top: 1.5rem; color: #4b5563; list-style: none; padding: 0; display: grid; gap: 0.5rem; font-size: 0.95rem;">
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-1">Residencia Temporal / Permanente</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-2">Renovaciones y Regularización</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-3">Cambio de Condición de Estancia</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-4">Reposición de Documento Migratorio</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-5">Permisos de Trabajo y Naturalización</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-6">Cambio de Domicilio / Nombre</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-mex-7">Cartas Consulares</span></li>
+                    </ul>
+                </div>
+                <!-- USA -->
+                <div class="glass" style="padding: 2.5rem; border-radius: 24px;">
+                    <i class="fas fa-passport" style="font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="ser-usa-title">Visas Americanas</h3>
+                    <ul style="margin-top: 1.5rem; color: #4b5563; list-style: none; padding: 0; display: grid; gap: 0.5rem; font-size: 0.95rem;">
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-usa-1">Primera Vez y Renovación</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-usa-2">Segundo Intento de Visa</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-usa-3">Monitoreo y Adelanto de Citas</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-usa-4">Preparación para Entrevista</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-usa-5">Todo tipo de visado USA</span></li>
+                    </ul>
+                </div>
+                <!-- Internacional & Pasaportes -->
+                <div class="glass" style="padding: 2.5rem; border-radius: 24px;">
+                    <i class="fas fa-globe-americas" style="font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="ser-world-title">Mundo y Pasaportes</h3>
+                    <ul style="margin-top: 1.5rem; color: #4b5563; list-style: none; padding: 0; display: grid; gap: 0.5rem; font-size: 0.95rem;">
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-world-1">Visas: China, Alemania, Japón, España</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-world-2">Pasaporte Mexicano (1ra vez/Renovación)</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-world-3">Asesoría Migratoria Personalizada</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-world-4">Revisión Documental Rigurosa</span></li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent-red);"></i> <span data-i18n="ser-world-5">Acompañamiento Integral</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section id="testimonios" style="background: white;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;" data-i18n="test-title">Lo que dicen nuestros clientes</h2>
+                <div style="width: 80px; height: 4px; background: var(--accent-red); margin: 0 auto;"></div>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="glass" style="padding: 2rem; border-radius: 20px;">
+                    <div style="color: #facc15; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem; color: #4b5563;" data-i18n="test-1-text">"Excelente servicio. Me ayudaron con mi residencia permanente en tiempo récord. Muy profesionales y siempre atentos a mis dudas."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--bg-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <strong style="color: var(--secondary-blue);">Maria G. 🇲🇽</strong>
+                    </div>
+                </div>
+                <div class="glass" style="padding: 2rem; border-radius: 20px;">
+                    <div style="color: #facc15; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem; color: #4b5563;" data-i18n="test-2-text">"La mejor asesoría para visa americana. Estaba muy nerviosa por la entrevista pero la preparación que me dieron fue clave para que me la aprobaran."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--bg-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <strong style="color: var(--secondary-blue);">Jorge R. 🇲🇽</strong>
+                    </div>
+                </div>
+                <div class="glass" style="padding: 2rem; border-radius: 20px;">
+                    <div style="color: #facc15; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem; color: #4b5563;">"Impeccable service. They handled the work permits for our international engineers with total efficiency. Highly recommended for corporate needs."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--bg-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <strong style="color: var(--secondary-blue);">Klaus M. 🇩🇪</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visa USA Section -->
+    <section id="visa-usa">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-image" style="height: 450px; background: #fff; border-radius: 30px; overflow: hidden; position: relative; box-shadow: var(--shadow-premium);">
+                    <img src="assets/images/visa.png" alt="Visa Americana Info" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                </div>
+                <div class="hero-content">
+                    <span style="color: var(--accent-red); font-weight: bold; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 1rem; display: block;" data-i18n="visa-tag">
+                        🔥 Asesoría Personalizada Paso a Paso
+                    </span>
+                    <h2 style="font-size: 2.8rem; margin-bottom: 1rem;" data-i18n="visa-title">¿Quieres tu <br><span style="color: var(--accent-red);">VISA AMERICANA?</span></h2>
+                    <p style="margin-bottom: 2rem; font-size: 1.1rem; color: #4b5563;" data-i18n="visa-desc">
+                        <strong>Evita errores que pueden hacer que te la nieguen.</strong> <br>
+                        Acompañamiento experto en todo el proceso.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2.5rem;">
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-check-circle" style="color: #22c55e;"></i> <span data-i18n="visa-1">Análisis de perfil</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-check-circle" style="color: #22c55e;"></i> <span data-i18n="visa-2">Llenado DS-160</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-check-circle" style="color: #22c55e;"></i> <span data-i18n="visa-3">Agendamiento de cita</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-hourglass-half" style="color: var(--primary-blue);"></i> <span data-i18n="visa-4">Monitoreo de fecha</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-check-circle" style="color: #22c55e;"></i> <span data-i18n="visa-5">Preparación entrevista</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.8rem;">
+                            <i class="fas fa-check-circle" style="color: #22c55e;"></i> <span data-i18n="visa-6">Revisión de documentos</span>
+                        </div>
+                    </div>
+                    
+                    <div style="background: #fefce8; border-left: 4px solid #facc15; padding: 1rem; margin-bottom: 2rem; border-radius: 0 10px 10px 0;">
+                        <p style="font-weight: bold; color: #854d0e;" data-i18n="visa-tip">⭐ ¡Aumenta tus Probabilidades de Aprobación!</p>
+                    </div>
+                    
+                    <a href="https://wa.me/522225188541?text=VISA" class="btn btn-primary" style="font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px; width: 100%; text-align: center;" data-i18n="visa-cta">
+                        Mándame Mensaje con la Palabra "VISA"
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diagnóstico Section -->
+    <section id="diagnostico" style="background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue)); color: white; text-align: center;">
+        <div class="container" style="max-width: 800px;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: white;" data-i18n="diag-title">¿Eres elegible para tu trámite?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2.5rem; opacity: 0.9;" data-i18n="diag-desc">No arriesgues tu dinero. Obtén un diagnóstico migratorio profesional y conoce tus probabilidades de éxito antes de iniciar.</p>
+            <a href="#contacto" class="btn" style="background: white; color: var(--primary-blue); font-size: 1.2rem; padding: 1.2rem 3rem;" data-i18n="diag-cta">Iniciar Diagnóstico Gratuito</a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container" style="max-width: 900px;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;" data-i18n="faq-title">Preguntas Frecuentes</h2>
+                <div style="width: 80px; height: 4px; background: var(--accent-red); margin: 0 auto;"></div>
+            </div>
+            <div style="display: grid; gap: 1.5rem;">
+                <details style="background: var(--bg-soft); padding: 1.5rem; border-radius: 15px; cursor: pointer;">
+                    <summary style="font-weight: 700; color: var(--secondary-blue); font-size: 1.1rem;" data-i18n="faq-1-q">¿Cuánto tiempo tarda el trámite de una visa?</summary>
+                    <p style="margin-top: 1rem; color: #4b5563;" data-i18n="faq-1-a">Los tiempos varían según el consulado, pero en Global Mobility Puebla monitoreamos el sistema diariamente para intentar adelantar tu cita lo más pronto posible.</p>
+                </details>
+                <details style="background: var(--bg-soft); padding: 1.5rem; border-radius: 15px; cursor: pointer;">
+                    <summary style="font-weight: 700; color: var(--secondary-blue); font-size: 1.1rem;" data-i18n="faq-2-q">¿Qué pasa si ya me negaron la visa antes?</summary>
+                    <p style="margin-top: 1rem; color: #4b5563;" data-i18n="faq-2-a">Analizamos las razones del rechazo anterior para corregir errores, fortalecer tu perfil y presentar una solicitud mucho más sólida en tu segundo intento.</p>
+                </details>
+                <details style="background: var(--bg-soft); padding: 1.5rem; border-radius: 15px; cursor: pointer;">
+                    <summary style="font-weight: 700; color: var(--secondary-blue); font-size: 1.1rem;" data-i18n="faq-3-q">¿Necesito ir a Puebla para mis trámites?</summary>
+                    <p style="margin-top: 1rem; color: #4b5563;" data-i18n="faq-3-a">Ofrecemos atención virtual para toda la República y asesoría presencial en nuestras oficinas en Puebla. El acompañamiento es constante sin importar tu ubicación.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" style="background-color: var(--bg-soft);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: start;">
+                <div>
+                    <h2 style="margin-bottom: 1.5rem;" data-i18n="contact-title">Contáctanos</h2>
+                    <p style="margin-bottom: 2.5rem; color: #4b5563;" data-i18n="contact-desc">Estamos listos para acompañarte en tu proceso. Agenda una asesoría virtual o presencial hoy mismo.</p>
+                    
+                    <div style="display: grid; gap: 2rem;">
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/522225188541" target="_blank" style="text-decoration: none; display: flex; align-items: center; gap: 1rem; color: inherit; transition: var(--transition-smooth);" class="contact-item">
+                            <div class="glass" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                                <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--secondary-blue);">WhatsApp</h4>
+                                <span style="color: #4b5563; font-weight: 600;">222 518 8541</span>
+                            </div>
+                        </a>
+                        <!-- Email -->
+                        <a href="mailto:global.mobility.puebla@gmail.com" style="text-decoration: none; display: flex; align-items: center; gap: 1rem; color: inherit; transition: var(--transition-smooth);" class="contact-item">
+                            <div class="glass" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                                <i class="fas fa-envelope" style="font-size: 1.2rem;"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--secondary-blue);" data-i18n="con-email">Correo Oficial</h4>
+                                <span style="color: #4b5563; font-weight: 600;">global.mobility.puebla@gmail.com</span>
+                            </div>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/globalmpuebla" target="_blank" style="text-decoration: none; display: flex; align-items: center; gap: 1rem; color: inherit; transition: var(--transition-smooth);" class="contact-item">
+                            <div class="glass" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-blue);">
+                                <i class="fab fa-instagram" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--secondary-blue);">Instagram</h4>
+                                <span style="color: #4b5563; font-weight: 600;">@globalmpuebla</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <form name="contacto-gms" method="POST" data-netlify="true" class="form-container" style="padding: 2.5rem;">
+                    <div class="input-group">
+                        <label for="name" data-i18n="form-name">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre" data-i18n-placeholder="form-name-ph">
+                    </div>
+                    <div class="input-group">
+                        <label for="email" data-i18n="form-email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com" data-i18n-placeholder="form-email-ph">
+                    </div>
+                    <div class="input-group">
+                        <label for="phone" data-i18n="form-phone">Teléfono / WhatsApp</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Tu número" data-i18n-placeholder="form-phone-ph">
+                    </div>
+                    <div class="input-group">
+                        <label for="service" data-i18n="form-service">Servicio de Interés</label>
+                        <select id="service" name="service">
+                            <option value="visa-usa" data-i18n="form-opt-1">Visa Americana</option>
+                            <option value="migracion-mexico" data-i18n="form-opt-2">Migración México</option>
+                            <option value="visas-mundo" data-i18n="form-opt-3">Visas para el Mundo</option>
+                            <option value="pasaportes" data-i18n="form-opt-4">Pasaportes</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="message" data-i18n="form-message">Mensaje</label>
+                        <textarea id="message" name="message" rows="4" placeholder="¿En qué podemos ayudarte?" data-i18n-placeholder="form-message-ph"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="form-btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/522225188541?text=Hola,%20vi%20su%20página%20y%20me%20gustaría%20más%20información" class="btn btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer style="background: var(--secondary-blue); color: white; padding: 4rem 0; text-align: center;">
+        <div class="container">
+            <p style="margin-bottom: 1rem;" data-i18n="footer-text">© 2026 Global Mobility Puebla. Facilitamos tu camino al mundo con seguridad y confianza.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
