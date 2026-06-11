@@ -82,7 +82,8 @@ const translations = {
         "faq-2-a": "Analizamos las razones del rechazo anterior para corregir errores, fortalecer tu perfil y presentar una solicitud mucho más sólida en tu segundo intento.",
         "faq-3-q": "¿Necesito estar en México para mis trámites?",
         "faq-3-a": "No, ofrecemos asesoría remota y acompañamiento global. Atendemos casos en todo el mundo de manera virtual y presencial en nuestras oficinas en Puebla.",
-        "footer-text": "© 2026 Global Mobility Puebla. Facilitamos tu camino al mundo con seguridad y confianza."
+        "footer-text": "© 2026 Global Mobility Puebla. Facilitamos tu camino al mundo con seguridad y confianza.",
+        "footer-credit": "Hecho con ❤️ por"
     },
     en: {
         "nav-servicios": "Services",
@@ -167,7 +168,8 @@ const translations = {
         "faq-2-a": "We analyze the reasons for the previous rejection to correct errors, strengthen your profile, and present a much more solid application on your second attempt.",
         "faq-3-q": "Do I need to be in Mexico for my procedures?",
         "faq-3-a": "No, we offer remote assistance and global guidance. We handle cases worldwide virtually and in-person at our offices in Puebla.",
-        "footer-text": "© 2026 Global Mobility Puebla. We facilitate your way to the world with safety and trust."
+        "footer-text": "© 2026 Global Mobility Puebla. We facilitate your way to the world with safety and trust.",
+        "footer-credit": "Made with ❤️ by"
     },
     de: {
         "nav-servicios": "Dienstleistungen",
@@ -252,7 +254,8 @@ const translations = {
         "faq-2-a": "Wir analysieren die Gründe für die vorherige Ablehnung, um Fehler zu korrigieren, Ihr Profil zu stärken und bei Ihrem zweiten Versuch einen viel solideren Antrag einzureichen.",
         "faq-3-q": "Muss ich in Mexiko sein, um meine Verfahren zu erledigen?",
         "faq-3-a": "Nein, wir bieten Fernberatung und globale Begleitung an. Wir bearbeiten Fälle weltweit virtuell und persönlich in unseren Büros in Puebla.",
-        "footer-text": "© 2026 Global Mobility Puebla. Wir erleichtern Ihnen den Weg in die Welt mit Sicherheit und Vertrauen."
+        "footer-text": "© 2026 Global Mobility Puebla. Wir erleichtern Ihnen den Weg in die Welt mit Sicherheit und Vertrauen.",
+        "footer-credit": "Mit ❤️ gemacht von"
     },
     pt: {
         "nav-servicios": "Serviços",
@@ -337,7 +340,8 @@ const translations = {
         "faq-2-a": "Analisamos os motivos da rejeição anterior para corrigir erros, fortalecer seu perfil e apresentar uma solicitação muito más sólida na segunda tentativa.",
         "faq-3-q": "Preciso estar no México para meus trâmites?",
         "faq-3-a": "Não, oferecemos assessoria remota e acompanhamento global. Atendemos casos em todo o mundo virtualmente e presencialmente em nossos escritórios em Puebla.",
-        "footer-text": "© 2026 Global Mobility Puebla. Facilitamos seu caminho ao mundo com segurança e confiança."
+        "footer-text": "© 2026 Global Mobility Puebla. Facilitamos seu caminho ao mundo com segurança e confiança.",
+        "footer-credit": "Feito com ❤️ por"
     }
 };
 

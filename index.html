@@ -7,6 +7,33 @@
     <title>Global Mobility Puebla | Servicios Migratorios y Asesoría Consular</title>
     <meta name="description"
         content="Despacho especializado en servicios migratorios, visas americanas y asesoría consular. Más de 10 años de experiencia brindando soluciones claras, seguras y confiables.">
+    <meta name="theme-color" content="#002D62">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://globalmobilitypuebla.netlify.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://globalmobilitypuebla.netlify.app/">
+    <meta property="og:title" content="Global Mobility Puebla | Servicios Migratorios y Asesoría Consular">
+    <meta property="og:description" content="Despacho especializado en servicios migratorios, visas americanas y asesoría consular. Más de 10 años de experiencia.">
+    <meta property="og:image" content="https://globalmobilitypuebla.netlify.app/favicon.png">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Global Mobility Puebla">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Global Mobility Puebla | Servicios Migratorios y Asesoría Consular">
+    <meta name="twitter:description" content="Despacho especializado en servicios migratorios, visas americanas y asesoría consular.">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="es" href="https://globalmobilitypuebla.netlify.app/">
+    <link rel="alternate" hreflang="en" href="https://globalmobilitypuebla.netlify.app/">
+    <link rel="alternate" hreflang="de" href="https://globalmobilitypuebla.netlify.app/">
+    <link rel="alternate" hreflang="pt" href="https://globalmobilitypuebla.netlify.app/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,6 +70,8 @@
 
 <body>
 
+    <a href="#main-content" style="position: absolute; top: -100px; left: 0; z-index: 9999; padding: 1rem; background: var(--secondary-blue); color: white; text-decoration: none; font-weight: 600; border-radius: 0 0 10px 0;" onfocus="this.style.top='0'" onblur="this.style.top='-100px'">Ir al contenido</a>
+
     <!-- Header -->
     <header class="glass" style="position: fixed; width: 100%; z-index: 1000; padding: 1rem 0;">
         <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
@@ -52,7 +81,7 @@
             </div>
 
             <div style="display: flex; gap: 1.5rem; align-items: center;">
-                <nav class="main-nav" style="display: flex; gap: 2rem; align-items: center;">
+                    <nav class="main-nav" aria-label="Navegación principal" style="display: flex; gap: 2rem; align-items: center;">
                     <a href="#servicios" data-i18n="nav-servicios"
                         style="text-decoration: none; color: var(--secondary-blue); font-weight: 600;">Servicios</a>
                     <a href="#visa-usa" data-i18n="nav-visa"
@@ -61,7 +90,7 @@
 
                 <!-- Language Selector -->
                 <div class="lang-selector" style="position: relative; display: inline-block;">
-                    <select id="langSelect"
+                    <select id="langSelect" aria-label="Seleccionar idioma"
                         style="background: white; border: 1px solid var(--primary-blue); border-radius: 20px; padding: 0.4rem 1.8rem 0.4rem 0.6rem; color: var(--secondary-blue); font-weight: 700; cursor: pointer; font-size: 0.75rem; appearance: none; -webkit-appearance: none; outline: none; box-shadow: var(--shadow-premium);">
                         <option value="es">🇲🇽 ES</option>
                         <option value="en">🇺🇸 EN</option>
@@ -77,6 +106,8 @@
             </div>
         </div>
     </header>
+
+    <main id="main-content">
 
     <!-- Hero Section -->
     <section class="hero">
@@ -102,8 +133,11 @@
                 </div>
                 <div class="hero-image"
                     style="height: 450px; background: #fff; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow-premium);">
-                    <img src="assets/images/hero.png" alt="Global Mobility Puebla"
-                        style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                    <picture>
+                        <source srcset="assets/images/hero.webp" type="image/webp">
+                        <img src="assets/images/hero.png" alt="Global Mobility Puebla" width="2816" height="1536" loading="lazy"
+                            style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                    </picture>
                 </div>
             </div>
         </div>
@@ -298,8 +332,11 @@
             <div class="hero-grid">
                 <div class="hero-image"
                     style="height: 450px; background: #fff; border-radius: 30px; overflow: hidden; position: relative; box-shadow: var(--shadow-premium);">
-                    <img src="assets/images/visa.png" alt="Visa Americana Info"
-                        style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                    <picture>
+                        <source srcset="assets/images/visa.webp" type="image/webp">
+                        <img src="assets/images/visa.png" alt="Visa Americana Info" width="2816" height="1536" loading="lazy"
+                            style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: var(--transition-smooth);">
+                    </picture>
                 </div>
                 <div class="hero-content">
                     <span
@@ -417,7 +454,7 @@
 
                     <div style="display: grid; gap: 2rem;">
                         <!-- WhatsApp -->
-                        <a href="https://wa.me/522225188541" target="_blank"
+                        <a href="https://wa.me/522225188541?text=Hola,%20vi%20su%20página%20y%20me%20gustaría%20más%20información" target="_blank"
                             style="text-decoration: none; display: flex; align-items: center; gap: 1rem; color: inherit; transition: var(--transition-smooth);"
                             class="contact-item">
                             <div class="glass"
@@ -502,6 +539,8 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
+    </main>
+
     <!-- Footer -->
     <footer style="background: var(--secondary-blue); color: white; padding: 4rem 0; text-align: center;">
         <div class="container">
@@ -510,6 +549,12 @@
             <a href="mailto:global.mobility.puebla@gmail.com" style="color: white; text-decoration: none;">
                 global.mobility.puebla@gmail.com
             </a>
+            <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.15);">
+                <p style="font-size: 0.85rem; opacity: 0.7;">
+                    <span data-i18n="footer-credit">Hecho con ❤️ por</span>
+                    <a href="https://blauklug.netlify.app/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.3);">blauklug</a>
+                </p>
+            </div>
         </div>
     </footer>
 
